@@ -1,0 +1,894 @@
+.hero {
+  background: #edf3fa;
+  border-bottom: 1px solid #e2eaf3;
+  padding: 62px 0 66px;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 58px;
+}
+.hero h1 {
+  font-size: clamp(42px, 5.2vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -0.065em;
+  margin: 20px 0;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--blue);
+}
+.hero p {
+  font-size: 17px;
+  color: #566b81;
+  max-width: 530px;
+}
+.hero-tag,
+.art-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #34587a;
+}
+.hero-tag > span,
+.art-label > span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3db58b;
+}
+.trust {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #60768e;
+  font-size: 12px;
+  margin-top: 20px;
+}
+.hero-art {
+  height: 405px;
+  border-radius: 24px;
+  background: #163554;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 36px #16355422;
+}
+.art-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.22;
+  background-image:
+    linear-gradient(#8ca3bd 1px, transparent 1px),
+    linear-gradient(90deg, #8ca3bd 1px, transparent 1px);
+  background-size: 35px 35px;
+  mask-image: linear-gradient(black, transparent);
+}
+.art-label {
+  position: absolute;
+  top: 28px;
+  left: 26px;
+  color: #d3e2f1;
+}
+.art-image {
+  position: absolute;
+  inset: 55px 48px 70px;
+  border-radius: 18px;
+  overflow: hidden;
+  transform: rotate(-5deg);
+  box-shadow: 0 16px 38px #0b203b55;
+}
+.art-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.floating-card {
+  position: absolute;
+  left: 22px;
+  bottom: 25px;
+  right: 22px;
+  background: white;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+  box-shadow: 0 9px 30px #0b203b44;
+}
+.floating-card small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.found-symbol {
+  background: #d9f3e6;
+  color: #147b59;
+  border-radius: 10px;
+  padding: 12px;
+  display: grid;
+  place-items: center;
+}
+.art-pin {
+  position: absolute;
+  top: 65px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #245ddd;
+  color: white;
+  padding: 9px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.art-pin svg {
+  width: 15px;
+}
+.hero + .wrap {
+  margin-top: -25px;
+  position: relative;
+}
+.steps-section {
+  background: #f0f4f8;
+}
+.steps svg {
+  color: var(--blue);
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 22px 0;
+}
+.steps article {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 23px;
+  display: grid;
+  gap: 10px;
+}
+.steps small {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 800;
+}
+.steps p {
+  font-size: 14px;
+  color: var(--muted);
+}
+.step-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #e7efff;
+}
+.cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: var(--navy);
+  color: white;
+  border-radius: 18px;
+  padding: 30px;
+}
+.cta p {
+  color: #c5d4e6;
+}
+.browse-layout {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+.browse-layout .item-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.filter-panel,
+.form-panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+}
+.filter-panel h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+.filter-panel .clear-filters {
+  width: 100%;
+  justify-content: center;
+  margin-top: 4px;
+}
+.results-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.results-header label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 13px;
+}
+.results-header select {
+  width: auto;
+}
+label {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 650;
+}
+input:not([type='file']),
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #cdd8e6;
+  border-radius: 8px;
+  padding: 11px;
+  background: white;
+  color: var(--navy);
+  font-weight: 400;
+}
+textarea {
+  resize: vertical;
+}
+.search-bar input {
+  border: 0;
+  padding: 9px 0;
+}
+.search-bar .search-category {
+  width: auto;
+  flex: 0 0 auto;
+  max-width: 170px;
+  border: 0;
+  border-inline-start: 1px solid var(--line);
+  border-radius: 0;
+  padding: 9px 12px;
+  background: transparent;
+  color: var(--navy);
+  font-weight: 650;
+  cursor: pointer;
+  outline: none;
+}
+.form-panel {
+  margin: 25px 0;
+}
+.form-panel h2 {
+  font-size: 21px;
+  margin: 20px 0;
+}
+.form-panel h2:first-child {
+  margin-top: 0;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 18px;
+}
+.type-select {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 21px;
+}
+.type-select button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 13px;
+  color: var(--navy);
+}
+.type-select button.selected {
+  background: #e9f0ff;
+  border-color: var(--blue);
+  color: var(--blue);
+  font-weight: 700;
+}
+.upload {
+  border: 2px dashed #c5d6eb;
+  border-radius: 12px;
+  background: #f7faff;
+  justify-items: center;
+  text-align: center;
+  padding: 24px;
+  color: #44658f;
+  cursor: pointer;
+}
+.upload img {
+  height: 150px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.upload input {
+  max-width: 100%;
+}
+.error {
+  font-size: 12px;
+  color: #b22939;
+  font-weight: 500;
+}
+.form-panel .actions {
+  margin-top: 20px;
+}
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  margin-top: 25px;
+  align-items: start;
+}
+.detail-image {
+  border-radius: 16px;
+}
+.detail-image img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+.detail-info {
+  padding: 12px 0;
+}
+.detail-facts {
+  margin: 25px 0;
+}
+.detail-facts p {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.detail-facts svg {
+  color: var(--blue);
+}
+.detail-facts strong {
+  display: block;
+  color: var(--navy);
+  font-size: 15px;
+}
+.detail-facts .place-detail {
+  display: block;
+  margin-top: 3px;
+  font-style: normal;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+.match-labels {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+.match-labels span {
+  background: #e7efff;
+  color: #2458a9;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 12px;
+}
+.contact-value {
+  padding: 15px 0;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.dashboard-title {
+  margin-top: 35px;
+}
+.report-list {
+  display: grid;
+  gap: 12px;
+}
+.report-list article {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.report-thumb {
+  width: 100px;
+  flex: none;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.image-missing {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: #eaf0f5;
+  color: #7c8ea3;
+  font-size: 13px;
+}
+.report-title {
+  flex: 1;
+  min-width: 0;
+}
+.report-title p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 5px 0;
+}
+.faq {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+.faq details {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  padding: 18px;
+}
+.faq summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.faq p {
+  margin-top: 12px;
+  color: var(--muted);
+}
+.return-form > p {
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.phone-input {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #cdd8e6;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+.phone-input:focus-within {
+  border-color: var(--blue);
+}
+.phone-prefix {
+  display: grid;
+  place-items: center;
+  padding: 0 12px;
+  background: #f0f4f8;
+  border-inline-end: 1px solid #cdd8e6;
+  color: var(--navy);
+  font-weight: 700;
+}
+.phone-input input {
+  border: 0;
+  border-radius: 0;
+  text-align: left;
+  letter-spacing: 0.5px;
+}
+.returned-to {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--green);
+}
+.returned-to a,
+.returned-box a {
+  color: var(--blue);
+  font-weight: 700;
+}
+.returned-box {
+  display: grid;
+  gap: 6px;
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid #bfe3d3;
+  border-radius: 12px;
+  background: #eefaf4;
+  font-size: 14px;
+}
+.returned-box > strong {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--green);
+}
+.returned-box small {
+  color: var(--muted);
+  font-size: 12px;
+}
+/* ===== Abdullah Aljadani (2342239):
+   receiver gender choice and the gender statistics report ===== */
+/* Receiver gender choice */
+.gender-field {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 15px;
+  font-size: 14px;
+  padding: 0;
+  border: 0;
+}
+.gender-field legend {
+  margin-bottom: 7px;
+  padding: 0;
+  font-weight: 650;
+}
+.gender-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.gender-options label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 11px;
+  border: 1px solid #cdd8e6;
+  border-radius: 10px;
+  background: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gender-options label.selected {
+  border-color: var(--blue);
+  background: #eef3fd;
+  color: var(--blue);
+}
+.gender-options input {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--blue);
+}
+
+/* Gender statistics report */
+.stats-report h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 36px;
+}
+.finding {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+  padding: 16px 18px;
+  border: 1px solid #bfe3d3;
+  border-radius: 12px;
+  background: #eefaf4;
+  color: var(--green);
+}
+.gender-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.gender-card {
+  display: grid;
+  gap: 4px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-top: 5px solid;
+  border-radius: 14px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+.gender-card.male {
+  border-top-color: var(--blue);
+}
+.gender-card.female {
+  border-top-color: #c2417f;
+}
+.gender-card strong {
+  font-size: 40px;
+  letter-spacing: -0.04em;
+}
+.gender-card.male strong {
+  color: var(--blue);
+}
+.gender-card.female strong {
+  color: #c2417f;
+}
+.gender-card span {
+  font-weight: 700;
+}
+.gender-card small {
+  color: var(--muted);
+}
+.gender-bar {
+  display: flex;
+  height: 38px;
+  margin-top: 16px;
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+}
+.gender-bar span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.gender-bar .male {
+  background: var(--blue);
+}
+.gender-bar .female {
+  background: #c2417f;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+.gender-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.gender-table th,
+.gender-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+.gender-table th {
+  background: #f6f8fb;
+  font-size: 13px;
+  color: var(--muted);
+}
+.gender-table tfoot td {
+  border-bottom: 0;
+  font-weight: 700;
+}
+.report-notes {
+  display: grid;
+  gap: 8px;
+  padding-right: 20px;
+  line-height: 1.8;
+}
+.report-notes a {
+  color: var(--blue);
+  font-weight: 700;
+}
+@media (max-width: 560px) {
+  .gender-card strong {
+    font-size: 32px;
+  }
+}
+/* ===== end of Abdullah Aljadani (2342239) ===== */
+/* ===== Anas Ibrahim Azib (2339571):
+   map location for found reports (Leaflet + OpenStreetMap) ===== */
+.map-field {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.map-box {
+  position: relative;
+  height: 260px;
+  border: 1px solid #cdd8e6;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+.map-box.empty {
+  height: 150px;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background-image:
+    linear-gradient(#eef3f9 1px, transparent 1px),
+    linear-gradient(90deg, #eef3f9 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.map-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  padding-block: 9px;
+  padding-inline: 9px 20px;
+  background: white;
+  border: 1px solid #cdd8e6;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px #142b4514;
+  color: var(--navy);
+  text-align: start;
+  transition:
+    transform 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.map-add:hover {
+  transform: translateY(-2px);
+  border-color: var(--blue);
+  box-shadow: 0 10px 24px #245ddd22;
+}
+.map-add strong {
+  display: block;
+  font-size: 15px;
+}
+.map-add small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+.map-add-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: var(--blue);
+  color: white;
+}
+.map-view {
+  width: 100%;
+  height: 100%;
+  isolation: isolate;
+  background: #eaf0f5;
+}
+.map-view.leaflet-container {
+  font: inherit;
+  font-weight: 400;
+}
+.map-pin {
+  background: none;
+  border: 0;
+  filter: drop-shadow(0 3px 4px #0b203b55);
+}
+.map-box-actions {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 10px;
+  z-index: 1;
+  display: flex;
+  gap: 8px;
+}
+.map-box-actions .button,
+.map-corner {
+  box-shadow: 0 4px 14px #142b4533;
+}
+.map-box-actions .remove {
+  color: #a72736;
+}
+.map-modal {
+  width: min(760px, calc(100% - 24px));
+}
+.map-frame {
+  position: relative;
+  height: min(420px, 55vh);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.map-corner {
+  position: absolute;
+  bottom: 12px;
+  inset-inline-end: 12px;
+  z-index: 1;
+}
+.map-hint {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: var(--navy);
+  color: white;
+  font-size: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.map-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding: 5px;
+  padding-inline-start: 12px;
+  border: 1px solid #cdd8e6;
+  border-radius: 10px;
+  color: #71839a;
+}
+.map-search:focus-within {
+  border-color: var(--blue);
+}
+.map-search input {
+  flex: 1;
+  border: 0;
+  outline: none;
+  padding: 8px 0;
+}
+.map-results {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 4px;
+  max-height: 180px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.map-results button {
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--navy);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: start;
+}
+.map-results button:hover {
+  background: #f0f5ff;
+}
+.map-note {
+  margin: 10px 0 14px;
+  font-size: 13px;
+}
+.map-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 9px;
+  padding: 7px 12px;
+  border: 1px solid #c9d9f8;
+  border-radius: 20px;
+  background: #e9f0ff;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+.map-chip:hover {
+  background: #dce7ff;
+}
+.spin {
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* ===== end of Anas Ibrahim Azib (2339571) ===== */

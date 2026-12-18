@@ -1,0 +1,294 @@
+@media (max-width: 1000px) {
+  .nav-links {
+    gap: 16px;
+  }
+  .hero-grid {
+    gap: 24px;
+  }
+  .item-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .browse-layout .item-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+  .nav {
+    height: 66px;
+  }
+  .mobile-toggle {
+    display: grid;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 66px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    animation: appear 0.2s;
+  }
+  .nav-links > a:not(.button) {
+    padding: 12px;
+  }
+  .hero {
+    padding: 35px 0 45px;
+  }
+  .hero-grid,
+  .detail-grid,
+  .browse-layout {
+    grid-template-columns: 1fr;
+  }
+  .hero-art {
+    height: 300px;
+  }
+  .section {
+    padding-block: 32px;
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .stats > div:nth-child(2) {
+    border-right: 0;
+  }
+  .item-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .report-list article {
+    flex-wrap: wrap;
+  }
+  .report-list .actions {
+    width: 100%;
+  }
+  .footer-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer-inner > div:first-child {
+    grid-column: 1/-1;
+  }
+  .cta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .section-heading {
+    flex-wrap: wrap;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .filter-panel {
+    padding: 16px;
+  }
+  .skeletons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 420px) {
+  .item-grid,
+  .browse-layout .item-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-art {
+    height: 255px;
+  }
+  .art-image {
+    inset: 50px 36px 60px;
+  }
+  .floating-card {
+    font-size: 12px;
+  }
+  .search-bar {
+    gap: 7px;
+    padding-left: 9px;
+  }
+  .search-bar input {
+    font-size: 13px;
+  }
+  .search-bar .button {
+    padding: 10px;
+  }
+  .search-bar .search-category {
+    max-width: 130px;
+    padding: 9px 4px;
+    font-size: 12px;
+  }
+  .form-panel {
+    padding: 16px;
+  }
+  .results-header {
+    flex-wrap: wrap;
+  }
+  .type-select {
+    flex-direction: column;
+  }
+  .toast {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+  .stats > div {
+    padding: 6px 15px;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Arabic typography and logical directions */
+:root {
+  font-family: Tahoma, Arial, 'Segoe UI', sans-serif;
+}
+h1,
+h2,
+h3,
+.hero h1,
+.stats strong,
+.eyebrow,
+.hero-tag,
+.art-label {
+  letter-spacing: 0;
+}
+.hero h1 {
+  line-height: 1.24;
+  font-size: clamp(38px, 4.8vw, 64px);
+}
+.logo > span:last-child {
+  direction: ltr;
+  display: block;
+  text-align: right;
+}
+.logo small {
+  direction: rtl;
+  letter-spacing: 0;
+  font-size: 11px;
+}
+.stats > div {
+  border-right: 0;
+  border-inline-end: 1px solid var(--line);
+}
+.stats > div:last-child {
+  border: 0;
+}
+.item-picture .status,
+.detail-image .status {
+  left: auto;
+  right: 12px;
+}
+.art-label {
+  left: auto;
+  right: 26px;
+}
+.art-pin {
+  right: auto;
+  left: 15px;
+}
+.search-bar {
+  padding: 7px 15px 7px 7px;
+}
+.text-link svg,
+.card-link svg,
+.cta .button svg,
+.footer-inner a svg {
+  transform: scaleX(-1);
+}
+.contact-value {
+  direction: ltr;
+  text-align: right;
+}
+.toast {
+  right: auto;
+  left: 22px;
+}
+input[type='date'],
+input[type='file'] {
+  direction: rtl;
+}
+@media (max-width: 760px) {
+  .stats > div:nth-child(2) {
+    border-inline-end: 0;
+  }
+}
+@media (max-width: 420px) {
+  .toast {
+    left: 12px;
+    right: 12px;
+  }
+  .search-bar {
+    padding: 7px 9px 7px 7px;
+  }
+}
+/* ===== Anas Ibrahim Azib (2339571): map location on small screens ===== */
+@media (max-width: 520px) {
+  /* Keep the map button above the OpenStreetMap credit line on narrow maps. */
+  .map-corner {
+    bottom: 30px;
+  }
+}
+@media (max-width: 420px) {
+  dialog {
+    padding: 18px;
+  }
+  .map-box {
+    height: 220px;
+  }
+  .map-add {
+    padding-inline-end: 14px;
+  }
+}
+/* ===== end of Anas Ibrahim Azib (2339571) ===== */
+/* ===== Ali Alsuhaimi (2338607): home statistics bar split into a count per category ===== */
+.stats.category-stats {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0;
+}
+.stats.category-stats > div {
+  padding: 6px 12px;
+  border: 0;
+  border-inline-end: 1px solid var(--line);
+}
+.stats.category-stats > div:last-child { border-inline-end: 0; }
+.stats.category-stats strong { color: var(--navy); }
+.stats.category-stats > div:first-child strong { color: var(--green); }
+@media (max-width: 1000px) {
+  .stats.category-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 16px; }
+  .stats.category-stats > div:nth-child(4n) { border-inline-end: 0; }
+}
+@media (max-width: 760px) {
+  .stats.category-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats.category-stats > div:nth-child(2n) { border-inline-end: 0; }
+}
+/* Merge fix (Anas Ibrahim Azib 2339571): the original bar colours its last figure green;
+   keep the last category navy so only the total is green. */
+.stats.category-stats > div:last-child strong { color: var(--navy); }
+/* ===== end of Ali Alsuhaimi (2338607) ===== */
